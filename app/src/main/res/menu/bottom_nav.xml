@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_starters"
+        android:icon="@drawable/ic_starters"
+        android:title="Starters" />
+    <item
+        android:id="@+id/nav_mains"
+        android:icon="@drawable/ic_mains"
+        android:title="Mains" />
+    <item
+        android:id="@+id/nav_desserts"
+        android:icon="@drawable/ic_desserts"
+        android:title="Desserts" />
+    <item
+        android:id="@+id/nav_drinks"
+        android:icon="@drawable/ic_drinks"
+        android:title="Drinks" />
+</menu>
